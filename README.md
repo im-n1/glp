@@ -1,3 +1,9 @@
+# WARNING
+
+Thanks to GitHub's hostile policy the repository has migrated to [Gitlab](https://gitlab.com/imn1/glp)
+
+This repository won't be updated anymore.
+
 # GLP
 
 <p align="center">
